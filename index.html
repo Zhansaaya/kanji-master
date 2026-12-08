@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kanji Master — 漢字マスター</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;700&family=Inter:wght@400;500;600;700&family=Orbitron:wght@500;600;800&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <button class="burger" id="burger" data-i18n-title="hdr.menu">☰</button>
+  <a class="brand" href="#/dashboard"><span class="brand-k jp">漢</span><span>Kanji Master</span></a>
+  <a class="lvl-chip" id="lvlChip" href="#/levels" data-i18n-title="hdr.level"></a>
+  <input class="input top-search" id="topSearch" data-i18n-ph="hdr.searchPh" data-i18n-title="hdr.search">
+  <button class="btn sm ghost" id="repeat" data-i18n-title="hdr.repeat">↻ <span class="hide-sm" data-i18n="hdr.sound"></span></button>
+  <div class="lang-sw" id="langSw"></div>
+  <button class="btn sm ghost icon-btn" id="setBtn" data-i18n-title="hdr.settings">⚙</button>
+</header>
+<nav class="topnav" id="sidebar"><div class="nav" id="nav"></div>
+  <p class="side-note small" id="sideNote">…</p></nav>
+<div class="layout">
+  <main id="main" class="main"></main>
+</div>
+<div id="warp" aria-hidden="true">
+  <div class="warp-bar" style="top:0;height:17%;animation-delay:0s"></div><div class="warp-bar" style="top:17%;height:16%;animation-delay:.03s"></div>
+  <div class="warp-bar" style="top:33%;height:18%;animation-delay:.06s"></div><div class="warp-bar" style="top:51%;height:15%;animation-delay:.02s"></div>
+  <div class="warp-bar" style="top:66%;height:17%;animation-delay:.05s"></div><div class="warp-bar" style="top:83%;height:17.5%;animation-delay:.08s"></div>
+  <div class="warp-grid"></div><div class="warp-line"></div>
+  <div class="warp-label"><span class="warp-jp" data-text=""></span><span class="warp-en"></span></div>
+</div>
+<script src="js/data.js"></script>
+<script src="js/ru.js"></script>
+<script src="js/ru2.js"></script>
+<script src="js/kk-data.js"></script>
+<script src="js/strokes.js"></script>
+<script src="js/core.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/locales/kk.js"></script>
+<script src="js/locales/en.js"></script>
+<script src="js/locales/ru.js"></script>
+<script src="js/remote.js"></script>
+<script src="js/fx.js"></script>
+<script src="js/writing.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/app.js"></script>
+<script src="js/train.js"></script>
+<script src="js/lab.js"></script>
+</body>
+</html>
